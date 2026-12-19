@@ -41,12 +41,13 @@ bool AchievementBarAQ::init(char const * title, char const * desc, char const * 
 		if (stats->m_challengeTime < 1048576) currentTime &= 1048575; // This attempts to fix the timer trim bug that misc bugfixes also fixes
 
 		auto timeLeft = (currentTime < stats->m_challengeTime) ? stats->m_challengeTime - currentTime : 0;
-		newDesc += (std::string)GameToolbox::getTimeString(timeLeft, true) + ".";
+		newDesc += GameToolbox::getTimeString(timeLeft, true) + ".";
 	} // if
 
 	// Save references
 	auto mainLayer = getChildByType<CCLayerColor>(0);
-	auto textNode = mainLayer->getChildByType<CCNode>(4);
+	auto textNode = mainLayer ? mainLayer->getChildByType<CCNode>(4) : nullptr;
+	if (!mainLayer || !textNode) return true;
 
 	// Create the new quest title
 	auto newTitleLabel = CCLabelBMFont::create("New Quest!", m_titleLabel->getFntFile());
