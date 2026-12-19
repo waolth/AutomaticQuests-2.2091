@@ -1,3 +1,7 @@
+# 1.1.3
+- Added 2.2091 support.
+- Updated for Geode v6.1.0.
+
 # 1.1.2
 - Fixed a timer bug when showing the time remaining until the new quests appear.
 - Updated Geode version to v5.1.0.
