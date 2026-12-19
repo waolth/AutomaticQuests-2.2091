@@ -8,7 +8,7 @@ using namespace geode::prelude;
 class $modify(GameStatsManagerAQ, GameStatsManager) {
 
 	struct Fields : public GJChallengeDelegate {
-		GameStatsManagerAQ* stats;
+		GameStatsManagerAQ* stats = nullptr;
 
 		int m_totalRewards = 0;
 		bool m_completed[4] = {false, false, false, false};
@@ -39,11 +39,11 @@ namespace AutomaticQuests {
 		return Mod::get()->getSettingValue<bool>("disable-mod");
 	} // isModEnabled
 
-	inline bool isFeatureDisabled(std::string setting) {
+	inline bool isFeatureDisabled(std::string_view setting) {
 		return isModDisabled() || Mod::get()->getSettingValue<bool>(setting);
 	} // isSettingEnabled
 
 	inline float getQuestTime() {
 		return Mod::get()->getSettingValue<double>("quest-time");
 	} // getQuestTime
-};
+}
