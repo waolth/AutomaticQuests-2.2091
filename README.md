@@ -1,24 +1,51 @@
-![Mod Version](https://api.geode-sdk.org/v1/mods/glow12.automaticquests/status_badge?stat=version)
-![Downloads](https://api.geode-sdk.org/v1/mods/glow12.automaticquests/status_badge?stat=downloads)
-![GD Version](https://api.geode-sdk.org/v1/mods/glow12.automaticquests/status_badge?stat=gd_version)
-![Geode Version](https://api.geode-sdk.org/v1/mods/glow12.automaticquests/status_badge?stat=geode_version)
+# Automatic Quests (Geode v6.1.0 Fork)
 
-# Automatic Quests
+> **Unofficial fork** updated for **Geode v6.1.0** and **Geometry Dash 2.2091** by **[waolth](https://github.com/waolth)**.
+>
+> All credit for the original mod goes to **glow12** ([glow13/AutomaticQuests](https://github.com/glow13/AutomaticQuests)).
 
-Have you ever forgotten to claim a completed quest, then collected a lot of rewards, then got frustrated that you missed out on using those rewards to make progress on the next quest?
+Have you ever forgotten to claim a completed quest, collected a bunch of rewards, and realized you missed out on progress toward the next quest? This Geometry Dash mod fixes that by claiming your quests automatically!
 
-No? Just me???
+## How It Works
 
-Well, to anyone who wants to complete your quests as efficiently as possible, this mod is for you!
+When you complete a quest, **Automatic Quests** automatically claims it and adds the rewarded diamonds to your profile. The quest notification bar also transitions to preview your next upcoming quest (or the time remaining until new quests appear), so you can immediately keep making progress without opening the quest menu.
 
-## How it Works
+## Features & Settings
 
-This is a simple mod for Geometry Dash that automatically claims your quests when you complete them! Upon completing a quest, the rewarded diamonds will be automatically added to your profile, and the quest notification will display your next upcoming quest. 
+- **Auto-Claim Quests**: Automatically claims completed quests and queues the next one.
+- **Diamond Collection Effect**: Displays quest diamond rewards on the *New Best* and *Level Complete* screens.
+- **Upcoming Quest Preview**: Shows the next quest (or countdown timer) inside the quest notification bar.
+- **Customizable Notification Duration**: Adjust how long the quest notification bar stays visible (2.0s – 6.0s).
+- Every feature can be individually toggled in the Geode mod settings.
 
-You can then immediately make progress on the next quest without having to go back to the quest menu and claim it! No extra setup required! So efficient!!!
+## Compatibility
 
-## Issues
+- **Geometry Dash**: `2.2091`
+- **Geode**: `v6.1.0`
+- **Platforms**: Windows, macOS (Intel & Apple Silicon), Android (32-bit & 64-bit)
+  - *Note: iOS 2.2091 support is temporarily disabled until `geode-sdk/bindings` adds the missing iOS bindings (`GameLevelManager::getGJChallenges` and `AchievementNotifier::achievementDisplayFinished`).*
 
-If you find a problem with the mod or have any suggestions, please create an issue on the mod's [GitHub](https://github.com/glow13/AutomaticQuests/issues) page.
+## Installation (Windows)
 
-This mod has been extensively tested by me, but there is still a possibility that something breaks, so please report any bugs you find!
+1. Make sure you have **Geometry Dash 2.2091** and **Geode v6.1.0** (or newer 6.x) installed.
+2. Download `waolth.automaticquests.geode` from the **Releases** page (or build artifacts).
+3. Copy `waolth.automaticquests.geode` into your Geode mods folder:
+   ```text
+   C:\Program Files (x86)\Steam\steamapps\common\Geometry Dash\geode\mods\
+   ```
+   *(If you previously installed an older version of `glow12.automaticquests.geode`, remove it to avoid duplicate hooks.)*
+4. Launch Geometry Dash.
+
+## Building from Source
+
+Make sure you have the [Geode CLI](https://docs.geode-sdk.org/getting-started/geode-cli/) and **Geode SDK v6.1.0** installed, then run:
+
+```bash
+geode build
+```
+
+## Credits
+
+- **Original Author**: **glow12** — [glow13/AutomaticQuests](https://github.com/glow13/AutomaticQuests)
+- **Geode v6.1.0 / GD 2.2091 Fork Maintainer**: **[waolth](https://github.com/waolth)**
+- Built with the [Geode SDK](https://geode-sdk.org/)
