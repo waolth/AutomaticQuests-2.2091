@@ -18,9 +18,11 @@ jobs:
         - name: macOS
           os: macos-latest
 
-        - name: iOS
-          os: macos-latest
-          target: iOS
+        # Disabled until geode-sdk/bindings adds 2.2091 iOS bindings for
+        # GameLevelManager::getGJChallenges and AchievementNotifier::achievementDisplayFinished
+        # - name: iOS
+        #   os: macos-latest
+        #   target: iOS
 
         - name: Android32
           os: ubuntu-latest
