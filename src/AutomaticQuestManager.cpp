@@ -117,7 +117,7 @@ void GameStatsManagerAQ::Fields::challengeStatusFailed() {
 	} // if
 
 	auto func = callfunc_selector(GameStatsManagerAQ::tryGetChallenges);
-	auto action = CCSequence::create(CCDelayTime::create(5), CCCallFunc::create(stats, func), 0);
+	auto action = CCSequence::createWithTwoActions(CCDelayTime::create(5), CCCallFunc::create(stats, func));
 	action->setTag(5);
 
 	auto actions = stats->getActionManager();
