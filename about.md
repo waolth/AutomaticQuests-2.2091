@@ -1,5 +1,7 @@
 # Automatic Quests
 
+*Fork updated for Geode v6.1.0 / GD 2.2091 by **waolth**. Original mod created by **glow12** ([glow13/AutomaticQuests](https://github.com/glow13/AutomaticQuests)).*
+
 Have you ever <cr>forgotten</c> to claim a completed quest, then collected a lot of <cj>rewards</c>, then got <cr>frustrated</c> that you missed out on using those rewards to make progress on the next quest?
 
 No? Just me???
