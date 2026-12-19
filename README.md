@@ -25,16 +25,19 @@ When you complete a quest, **Automatic Quests** automatically claims it and adds
 - **Platforms**: Windows, macOS (Intel & Apple Silicon), Android (32-bit & 64-bit)
   - *Note: iOS 2.2091 support is temporarily disabled until `geode-sdk/bindings` adds the missing iOS bindings (`GameLevelManager::getGJChallenges` and `AchievementNotifier::achievementDisplayFinished`).*
 
-## Installation (Windows)
+## Installation
 
 1. Make sure you have **Geometry Dash 2.2091** and **Geode v6.1.0** (or newer 6.x) installed.
-2. Download `waolth.automaticquests.geode` from the **Releases** page (or build artifacts).
-3. Copy `waolth.automaticquests.geode` into your Geode mods folder:
-   ```text
-   C:\Program Files (x86)\Steam\steamapps\common\Geometry Dash\geode\mods\
-   ```
-   *(If you previously installed an older version of `glow12.automaticquests.geode`, remove it to avoid duplicate hooks.)*
-4. Launch Geometry Dash.
+2. Download the multi-platform `waolth.automaticquests.geode` file from the [Releases](https://github.com/waolth/AutomaticQuests-2.2091/releases/latest) page.
+3. Remove any older `glow12.automaticquests.geode` to avoid conflicts.
+4. Install the mod for your platform:
+   - **Windows**: Copy `waolth.automaticquests.geode` into:
+     ```text
+     C:\Program Files (x86)\Steam\steamapps\common\Geometry Dash\geode\mods\
+     ```
+   - **macOS**: Copy `waolth.automaticquests.geode` into your `Geometry Dash/geode/mods/` folder.
+   - **Android (32-bit & 64-bit)**: Copy `waolth.automaticquests.geode` into your Geode `mods` folder (or install it from file via the Geode menu).
+5. Launch (or restart) Geometry Dash.
 
 ## Building from Source
 
@@ -43,6 +46,10 @@ Make sure you have the [Geode CLI](https://docs.geode-sdk.org/getting-started/ge
 ```bash
 geode build
 ```
+
+## Issues
+
+For bugs related to this fork, please open an issue on [waolth/AutomaticQuests-2.2091/issues](https://github.com/waolth/AutomaticQuests-2.2091/issues).
 
 ## Credits
 
